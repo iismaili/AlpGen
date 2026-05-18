@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+nibabel
+scikit-image
+numpy-stl
+streamlit
+plotly
+joblib
+numpy
+dicom2nifti
