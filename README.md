@@ -73,4 +73,4 @@ Follow the steps below to run the project on your own computer (Local Server):
 ---
 
 ## 👨‍💻 Developer & License
-© 2026 **ALPGEN Systems** - A Domestic Technology Project developed specifically for the Teknocak Fair.
+© 2026 **ALPGEN Systems** 
